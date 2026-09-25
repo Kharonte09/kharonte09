@@ -22,7 +22,7 @@ entregárselo antes a un tercero.
 
 Columnas de seguridad dirigidas tanto a gente de fuera del sector como gente mas tecnica.
 
-🔗 **[kharonte.vercel.app](https://kharonte.vercel.app/)**
+🔗 **[kharonte.vercel.app](https://kharonte.es)**
 
 <!--
   Cuando tenga 5-6 columnas, plantear automatizar esta sección con
